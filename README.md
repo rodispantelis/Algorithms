@@ -2,7 +2,7 @@
 
 ## Genetic Algorithms
 
-* **Parameter-Tuning**. A tuning algorithm that optimizes the running parameters of other applications. Used in [1].
+* [**Parameter-Tuning**](https://rodispantelis.github.io/Algorithms/Parameter_Tuning). A tuning algorithm that optimizes the running parameters of other applications. Used in [1].
 
 * **Clique_GA**. A genetic algorithm for the CLIQUE problem.
  
